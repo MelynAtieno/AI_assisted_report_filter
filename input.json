@@ -1,0 +1,24 @@
+[{
+"report_id": "RPT001",
+"patient_name": "John Smith",
+"content": "Patient John Smith was seen for ongoing chest pain following a domestic abuse incident. Referral to cardiology recommended."
+},
+
+{
+"report_id": "RPT002",
+"patient_name": "Jane Doe",
+"content": "Discharge summary for Jane Doe. Was collected by mother at St John Hospital. Treatment for acute appendicitis successful. No complications."
+},
+
+{
+"report_id": "RPT003",
+"patient_name": "Liam Nguyen",
+"content": "Lab results indicate elevated liver enzymes. Possible side effects of current medication. Discussed clinical trial options with Luke Nguyen."
+},
+
+{
+"report_id": "RPT004",
+"patient_name": "Michael Brown",
+"content": "Mental health review for Michael Brown. History of suicide attempts noted. Lives with his neighbour, Tom.",
+"instruction_type": "Summary"
+}]

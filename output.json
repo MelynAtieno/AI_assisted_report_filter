@@ -1,0 +1,36 @@
+[
+    {
+        "report_id": "RPT001",
+        "classification": "Referral",
+        "redacted_text": "Patient John Smith was seen for ongoing chest pain following a [REDACTED] incident. Referral to cardiology recommended.",
+        "redacted_terms": [
+            "domestic abuse"
+        ]
+    },
+    {
+        "report_id": "RPT002",
+        "classification": "Discharge",
+        "redacted_text": "Discharge summary for Jane Doe. Was collected by [REDACTED] at St John Hospital. Treatment for acute appendicitis successful. No complications.",
+        "redacted_terms": [
+            "mother"
+        ]
+    },
+    {
+        "report_id": "RPT003",
+        "classification": "Results",
+        "redacted_text": "Lab results indicate elevated liver enzymes. Possible side effects of current medication. Discussed clinical trial options with [REDACTED].",
+        "redacted_terms": [
+            "Luke Nguyen"
+        ]
+    },
+    {
+        "report_id": "RPT004",
+        "classification": "Results",
+        "redacted_text": "Mental health review for Michael Brown. History of [REDACTED] attempts noted. Lives with his [REDACTED], [REDACTED].",
+        "redacted_terms": [
+            "suicide",
+            "neighbour",
+            "Tom"
+        ]
+    }
+]
